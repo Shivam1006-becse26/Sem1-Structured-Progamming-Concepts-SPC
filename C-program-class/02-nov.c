@@ -1,0 +1,16 @@
+#include <stdio.h>
+#include <string.h>
+/* printing a square star pattern */
+int main()
+{
+     int a ;
+     scanf("%d",&a);
+     for (int i = 1; i <a+1 ; i++)
+     {
+        for (int  j = 1; j < a+1; j++)
+        { printf("* ");}
+        printf("\n");
+     }
+     
+     return 0;
+}
